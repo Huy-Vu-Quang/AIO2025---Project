@@ -31,7 +31,7 @@ def factorical_calculator():
     if st.button("Calculate"):
         result = fact(number)
         st.write(f"The factorial of {number} is {result}")
-    st.image(r"D:\AIO2025\Module 1\Code\Project 1-1\bonus.jpg",use_container_width=True)
+    st.image(r"bonus.jpg",use_container_width=True)
     if st.button("Sign out"):
         st.session_state.logged_in = False
         st.session_state.user_name = ""
