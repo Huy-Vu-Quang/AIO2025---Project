@@ -60,6 +60,8 @@ st.slider('Value:',
 name = st.text_input('Your name:')
 st.write(name)
 age = st.number_input('Your age:')
+if st.button('Tăng'):
+        age += 1
 st.write(age)
 
 if st.button('Say hello'):
@@ -90,3 +92,4 @@ if st.button('Họ và tên'):
         st.write(st.session_state['key'])
 else:
         st.session_state['key'] = 'Vu'
+
